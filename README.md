@@ -1,2 +1,18 @@
-# ab-testing-causal-inference-framework
-Production-grade experimentation platform built with Python and Streamlit featuring A/B testing, Bayesian analysis, causal inference, power analysis, and automated decision engine.
+# A/B Testing & Causal Inference Framework
+
+Production-style experimentation dashboard with A/B testing, Bayesian inference, causal inference, decisioning, and experiment tracking.
+
+## Run
+
+```bash
+pip install -r requirements.txt
+streamlit run dashboard/app.py
+```
+
+## Streamlit Cloud
+
+Main file path:
+
+```text
+dashboard/app.py
+```
